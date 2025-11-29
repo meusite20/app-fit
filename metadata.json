@@ -1,0 +1,7 @@
+{
+  "name": "NutriVision AI",
+  "description": "Seu assistente pessoal de emagrecimento com análise de alimentos por IA, dicas de treino e planos nutricionais.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
